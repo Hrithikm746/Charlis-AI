@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charlis AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">✦ Charlis AI</div>
+
+            <button class="new-chat">+ New Chat</button>
+
+            <div class="history">
+                <p class="history-title">Recent Chats</p>
+                <div class="chat-item">💬 Hello Charlis</div>
+                <div class="chat-item">💬 Write a story</div>
+                <div class="chat-item">💬 Explain AI</div>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">C</div>
+                <span>Charlis AI User</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main">
+
+            <header class="topbar">
+                <span>Charlis AI</span>
+                <button class="menu">☰</button>
+            </header>
+
+            <section class="welcome">
+                <div class="ai-icon">✦</div>
+                <h1>Welcome to <span>Charlis AI</span></h1>
+                <p>Your intelligent AI assistant. Ask me anything.</p>
+            </section>
+
+            <!-- Suggestions -->
+            <section class="suggestions">
+                <div class="suggestion">💡 Explain something</div>
+                <div class="suggestion">✍️ Write something</div>
+                <div class="suggestion">💻 Help with coding</div>
+                <div class="suggestion">🌍 Explore ideas</div>
+            </section>
+
+            <!-- Chat Messages -->
+            <div class="messages" id="messages"></div>
+
+            <!-- Input -->
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Message Charlis AI..."
+                >
+                <button id="sendBtn">➤</button>
+            </div>
+
+            <p class="disclaimer">
+                Charlis AI can make mistakes. Check important information.
+            </p>
+
+        </main>
+    </div>
+
+</body>
+</html>
